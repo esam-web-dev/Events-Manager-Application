@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>E</title>
+</head>
+<body>
+        <h1>Events Manager Application</h1>
+    <div class="container">
+
+        <div class="add-box">
+            <h1>Add Event</h1>
+            <form action="">
+                <input type="text" placeholder="Event Name"       class="event-name" required> <!-- ما رح تشتغل شرط لحتا تشتغل لازم تكون بقلب فورم ومو زر عندك بل سبمنيت -->
+                <input type="text" placeholder="Event orginezer"  class="event-orginezer" required>
+                <input type="date"                                class="event-data" required>
+                <input type="submit" class="addBtn" value="Add Event" onclick="addEvent()"></input>
+            </form>
+        </div>
+
+        <div class="eventsDisplay"></div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
